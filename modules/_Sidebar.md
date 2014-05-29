@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](Snowplow technical documentation)
+[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](ShineISP technical documentation)
 
 **1. Overview**  
 [Overview](cms)  
