@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](ShineISP technical documentation)
+[**HOME**](Home) 
 
 **1. Overview**  
 [Overview](cms)  
