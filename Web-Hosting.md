@@ -1,3 +1,5 @@
+### Why a new free web hosting customer management system?
+
 It’s simple: We at Shine Software strongly believe in the concept of free software, open for every one to improve and adapt it to individual needs. Cooperation. 
 
 We invite anybody who would like to cooperate with us to **improve the ShineISP system**. Just contact us by mail and we will answer you as soon as possible. 
