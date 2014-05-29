@@ -41,4 +41,31 @@ Show or hide a cms in the frontend side of the website.
 Set the language version of the page.
 
 ### Layout
-Layout is built with a small set of XML tags that are easy to learn. 
+Layout is built with a small set of XML tags that are easy to learn. For instance:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<layout>
+    <default template="2columns-right"> 
+        <commons> 
+            <blocks>
+                 <block side="right">contacts</block>
+                 <block side="right">callout</block>                 
+            </blocks>
+        </commons>
+    </default>
+</layout>
+```
+
+In this case you can set the template layout name and the blocks included. 
+
+### CMS Layouts
+There are some layouts:
+
+- blank
+- 1column
+- 2columns-left
+- 2columns-right
+- 3columns
+
+
