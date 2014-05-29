@@ -18,6 +18,7 @@
       * [Error Pages](Error Pages)    
     * [Cms](Cms)  
       * [Pages](Pages)
-      * [Blocks](Blocks)
-
-
+      * [Blocks](Blocks)  
+* [Error Handler](Error Handler)
+    * [Error Pages](Error Pages)
+    * [Logging](Logging)
