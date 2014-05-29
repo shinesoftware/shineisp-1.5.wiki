@@ -1,0 +1,1 @@
+Copyright &copy; 2012-2014 Shine Software Italy
