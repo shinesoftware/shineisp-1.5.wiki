@@ -1,0 +1,1 @@
+ShineISP save all the exceptions in a simple text file called 
