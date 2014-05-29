@@ -1,0 +1,1 @@
+A content management system (CMS) is a computer program that allows publishing, editing and modifying content as well as maintenance from a central interface. 
