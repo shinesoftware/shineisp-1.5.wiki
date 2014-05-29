@@ -1,7 +1,7 @@
-[**HOME**](Home) > [**TECHNICAL DOCUMENTATION**](ShineISP technical documentation)
+[**HOME**](Home) > [**GENERAL DOCUMENTATION**](ShineISP general documentation)
 
 **1. Overview**  
 [Idea](idea)  
-[Web Hosting](webhosting)
-[Getting Involved](gettinginvolved)
-[Translate](translate)
+[webhosting](Web Hosting)
+[gettinginvolved](Getting Involved)
+[translate](Translate)
