@@ -49,15 +49,15 @@ Layout is built with a small set of XML tags that are easy to learn. For instanc
     <default template="2columns-right"> 
         <commons> 
             <blocks>
-                 <block side="right">contacts</block>
-                 <block side="right">callout</block>                 
+                 <block side="right">block1</block>
+                 <block side="right">block2</block>                 
             </blocks>
         </commons>
     </default>
 </layout>
 ```
 
-In this case you can set the template layout name and the blocks included. 
+In this case you can set the template layout name and the blocks included in the right side of the **2columns-right** layout. 
 
 ### CMS Layouts
 There are some layouts:
