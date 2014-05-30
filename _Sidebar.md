@@ -3,7 +3,6 @@
 * [ShineISP Overview](ShineISP Overview)
   * [Web Hosting](Web Hosting)
   * [Getting Involved](Getting Involved)  
-  * [Translating ShineISP](Translating ShineISP)
 * [Modules](Modules)
     * [Admin](Admin)
       * [Layout](Admin Layout)
