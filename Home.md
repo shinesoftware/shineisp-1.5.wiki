@@ -2,7 +2,33 @@ Welcome to **ShineISP** - the open-source software powered by M. Turillo, Shine 
 
 <a name="idea" />
 ### The idea behind the project
-The idea behind the project. The idea for the project was born here at Shine Software headquarters. We found our customer registration process was annoying and complicated because we had to enter the same data 5 times in 5 different systems. Not to mention this process was time-consuming and a potential source of making mistakes. So we thought to build us a small and modular system in order to simplify our customers accounting tasks. It turned out to become a project which has been growing day by day ever since we started it, thanks to the help and support of a (small) community and the simple approach to the project. There are many features to be included into the first alpha release and we are excited to start the "real thing".
+The idea behind the project. The idea for the project was born here at Shine Software headquarters. We found our customer registration process was annoying and complicated because we had to enter the same data 5 times in 5 different systems. Not to mention this process was time-consuming and a potential source of making mistakes. 
+
+So we thought to build us a small and modular system in order to simplify our customers accounting tasks. It turned out to become a project which has been growing day by day ever since we started it, thanks to the help and support of a (small) community and the simple approach to the project. There are many features to be included into the first alpha release and we are excited to start the "real thing".
+
+### Why Zend Framework 2?
+
+Zend Framework 2 is one of the most important framework for the web and in this new release offers the "Module Concept". In the last version of the ShineISP software we had some difficulties to create a distribution of the modules with the software developers because our software was in such way "monolithic". Now the new version of the ShineISP let you free to create your own module by simply using all the features of the new Zend Framework
+
+### Database and Migration of Data
+
+ShineISP v.2 will use MySQL but we will try to offer also other database adapters in order to leave free the developers to improve the performance and the feature of the software. Zend Framework offers many way to connect the databases and the high quality of the code let you create a module to handle different adapters. In this new project we will use Zend/Db instead of the Doctrine in order to speed up the software. We are trying to maintain the data structure as much as possible close the old version in order to create a simple way to migrate the data.
+
+### How can I contribute?
+
+It's really simple because at the moment we are at the "Scratch Step". Now we can choose what we need to include in the software and how to write it. So if you are interested in a real collaboration with us, don't be scared write us! By the way you can help us in these important steps:
+
+- Write a simple analysis of the main modules
+- Create a documentation wiki site
+- Develop a ShineISP module
+- Translate the new version
+- Create a Import / Export data tool for the old and the new project
+- Promote the project
+- Create a template
+- Send simple suggestions and ideas 
+- or simple support us offering a beer! ;)
+
+There are many way to help us, so the software is free and open but we need to see your sweating forehead! :)
 
 <a name="translate" />
 ### Can I help to translate the project in my language? 
