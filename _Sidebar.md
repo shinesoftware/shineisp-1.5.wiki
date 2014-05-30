@@ -1,7 +1,6 @@
 [**HOME**](Home) 
 
 * [ShineISP Overview](ShineISP Overview)
-  * [The Idea](Idea)
   * [Web Hosting](Web Hosting)
   * [Getting Involved](Getting Involved)  
   * [Translating ShineISP](Translating ShineISP)
