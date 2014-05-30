@@ -1,5 +1,7 @@
 Welcome to **ShineISP** - the open-source software powered by M. Turillo, Shine Software developers and the Web community.
 
+After 2 years of experiences with ShineISP v.1 and Zend Framework 1.12 and Doctrine we are ready to start the new version of the software. More powerful and extensible. Thanks to all the users, IT companies the new version is completely open to a develop collaboration of the modules.
+
 <a name="idea" />
 ### The idea behind the project
 The idea behind the project. The idea for the project was born here at Shine Software headquarters. We found our customer registration process was annoying and complicated because we had to enter the same data 5 times in 5 different systems. Not to mention this process was time-consuming and a potential source of making mistakes. 
