@@ -4,6 +4,7 @@
     * [Web Hosting](Web Hosting)
     * [Getting Involved](Getting Involved)  
 * Configuration
+    * [Web Server](Web Server)
     * [Database Configuration](Database Configuration)
 * [Modules](Modules)
     * [Admin](Admin)
