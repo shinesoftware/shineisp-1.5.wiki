@@ -1,8 +1,10 @@
 [**HOME**](Home) 
 
 * ShineISP Overview
-  * [Web Hosting](Web Hosting)
-  * [Getting Involved](Getting Involved)  
+    * [Web Hosting](Web Hosting)
+    * [Getting Involved](Getting Involved)  
+* Configuration
+    * [Database Configuration](Database Configuration)
 * [Modules](Modules)
     * [Admin](Admin)
       * [Layout](Admin Layout)
