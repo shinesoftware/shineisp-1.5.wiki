@@ -16,3 +16,15 @@ To setup apache, setup a virtual host to point to the public/ directory of the p
     </Directory>
 </VirtualHost>
 ```
+
+Then you have to edit your own hosts file. You can find it here:
+
+- Linux /etc/hosts
+- Windows C:\Windows\System32\drivers\etc\
+- MAC /etc/hosts
+
+Add this simple line at the end of the file:
+
+    127.0.0.1      www.myshineisp.com myshineisp.com
+
+Then you have to restart the web server, open your preferite browser and type: http://www.myshineisp.com
