@@ -1,7 +1,7 @@
 If you would like to participate you will need a workstation with this software: Install and configure the latest version of Apache Web Server Install and configure the latest version of MySql 
 
 ### What do I need to know before starting to develop? 
-Because we designed ShineISP in a modular way, you don’t have to be an expert on programming to start developing. It may however come in handy when you have a (basic) knowledge of one or more of these fields:
+We designed ShineISP in a modular way, you don’t have to be an expert on programming to start developing. It may however come in handy when you have a (basic) knowledge of one or more of these fields:
 
 * PHP
 * Zend Framework v.2.x
