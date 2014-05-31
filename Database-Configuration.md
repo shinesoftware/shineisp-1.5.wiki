@@ -12,7 +12,7 @@ followed by your admin password. Press enter.
 ### Setup the application
 In order to setup your connection string, you have to edit the pdo.local.php file located at /config/autoload/pdo.local.php
 
-    $dbParams = array(
+    return array(
         'hostname'  => 'localhost',
         'driver' => 'PdoMysql',
         'database' => 'MYDATABASE',
