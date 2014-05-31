@@ -9,7 +9,7 @@ Using the Shell terminal, type:
 
 followed by your admin password. Press enter.
 
-### Setup the application
+### Setup the database credentials
 In order to setup your connection string, you have to edit the pdo.local.php file located at /config/autoload/pdo.local.php
 
 ```php
