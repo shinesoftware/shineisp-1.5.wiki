@@ -6,6 +6,7 @@
 * Configuration
     * [Web Server](Web Server)
     * [Database Configuration](Database Configuration)
+    * [Software Configuration](Software Configuration)
 * [Modules](Modules)
     * [Admin](Admin)
       * [Layout](Admin Layout)
