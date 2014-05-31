@@ -14,11 +14,10 @@ In order to setup your connection string, you have to edit the pdo.local.php fil
 
     $dbParams = array(
         'hostname'  => 'localhost',
-        'driver' => 'Pdo',
+        'driver' => 'PdoMysql',
         'database' => 'MYDATABASE',
         'username' => 'MYUSER',
         'password' => 'MYPASSWORD',
-        'options' => array('buffer_results' => true),
     );
 
 ### Import the data structure
