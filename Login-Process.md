@@ -43,6 +43,39 @@ The restore of the password is handled by the GoalioForgotPassword module that l
 Nowaday the social networks are one of the most important "tool" to grab new users and their services like the "application" are useful to connect our software to get the user data. The module that enable ShineISP to connect itself by the social media are hybridauth and ScnSocialAuth.
 These modules handle many adapters that let you free to offer to your clients a way to register and login to your ShineISP website. 
 
+### Set the Social Network application profiles
+In order to use the Social Network adapter you have to create in each prefered service the "Application Id" as described in each service. Then you will get the "secret" code to use into your ShineISP application. For instance, if you need the facebook connection into your ShineISP application you have to create a local file in the /config/autoload/scn-social-auth.local.php and insert the facebook_client_id and the facebook_secret in this way:
+
+```php
+$settings = array(
+    /**
+     * Facebook Client ID
+     *
+     * Please specify a Facebook Client ID
+     */
+    //'facebook_client_id' => 'your-client-id',
+
+    /**
+     * Facebook Secret
+     *
+     * Please specify a Facebook Secret
+     */
+    //'facebook_secret' => 'your-secret',
+)
+```
+Then you have to enable it by the /config/autoload/scn-social-auth.global.php
+
+```php
+    /**
+     * Facebook Enabled
+     *
+     * Please specify if Facebook is enabled
+     */
+    'facebook_enabled' => true,
+```
+
+For all the Social Adapters you have to read the ScnSocialAuth documentation. The link is posted below.
+
 ### Social Network Layout
 The layout of the social network module is located at /module/Base/view/scn-social-auth. 
 
