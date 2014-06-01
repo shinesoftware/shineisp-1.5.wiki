@@ -44,7 +44,13 @@ Nowaday the social networks are one of the most important "tool" to grab new use
 These modules handle many adapters that let you free to offer to your clients a way to register and login to your ShineISP website. 
 
 ### Set the Social Network application profiles
-In order to use the Social Network adapter you have to create in each prefered service the "Application Id" as described in each service. Then you will get the "secret" code to use into your ShineISP application. For instance, if you need the facebook connection into your ShineISP application you have to create a local file in the /config/autoload/scn-social-auth.local.php and insert the facebook_client_id and the facebook_secret in this way:
+In order to use the Social Network adapter you have to create in each prefered service an application and then the service will release a "Client Id" and "Secret". Then you have to write the **Client Id** and the "secret" code into your ShineISP application. 
+
+If you don't create or set the following files in ShineISP configuration you will get this error:
+
+    Your application id and secret are required in order to connect to [social media]
+
+For instance, if you need the facebook connection into your ShineISP application you have to create a local file in the /config/autoload/scn-social-auth.local.php and insert the facebook_client_id and the facebook_secret in this way:
 
 ```php
 $settings = array(
