@@ -7,7 +7,11 @@ This module helps you to handle the users in a simple database structure with tw
 - user_role (groups of user)
 - user_role_linker (join table for roles and users)
 
-The main url path to access to the user module is **http://www.myshineisp.com/user**. By this link your users can login, register, or see their dashboard. 
+The main url path to access to the user module is:
+    
+    http://www.myshineisp.com/user
+
+By this link your users can login, register, or see their dashboard. 
 
 ### How it works?
 When a user try to register his account on ShineISP a new record is created in the user table with the main information like username, email, display_name, password, state. Then when a register.post event (Cms/Listeners/UserRegisterListener.php) is dispatched a new record is set in the user_role_linker table. This last record specify the role of the user.
@@ -33,10 +37,10 @@ return array(
 The registration layout, the login layout, as well as other layouts are customizable by the "override" of the ZfcUser original layout module. The path of the layouts are located at /module/Base/view/zfc-user/user/
 
 ### Forgot password?
-The restore of the password is handled by the goalio-forgot-password module that let you offer to your client a way to get a mail message for reset their password with a new one. The path of the mail messages is located at /module/Base/view/goalio-forgot-password/email/forgot.phtml and the layout of the form is located at /module/Base/view/forgot/
+The restore of the password is handled by the GoalioForgotPassword module that let you offer to your client a way to get a mail message for reset their password with a new one. The path of the mail messages is located at /module/Base/view/goalio-forgot-password/email/forgot.phtml and the layout of the form is located at /module/Base/view/forgot/
 
 ### Social Networks
-Nowaday the social networks are one of the most important "tool" to grab new users and their services like the "application" are useful to connect our software to get the user data. The module that enable ShineISP to connect itself by the social media are hybridauth and scn-social-auth.
+Nowaday the social networks are one of the most important "tool" to grab new users and their services like the "application" are useful to connect our software to get the user data. The module that enable ShineISP to connect itself by the social media are hybridauth and ScnSocialAuth.
 These modules handle many adapters that let you free to offer to your clients a way to register and login to your ShineISP website. 
 
 ### Social Network Layout
