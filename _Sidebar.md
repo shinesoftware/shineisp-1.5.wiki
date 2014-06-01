@@ -18,6 +18,7 @@
       * [Localization](Localization)
       * [Common Layout](Common Layout)
       * [Error Pages](Error Pages)    
+      * [Login Process](Login Process)
     * [Cms](Cms)  
       * [Pages](Pages)
       * [Blocks](Blocks)  
