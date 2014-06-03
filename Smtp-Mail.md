@@ -16,3 +16,6 @@ $settings = array(
     )
 );
 ```
+
+### Links
+- GoalioMailService https://github.com/goalio/GoalioMailService
