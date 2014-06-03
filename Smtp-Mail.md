@@ -5,14 +5,14 @@ $settings = array(
     'transport_class' => 'Zend\Mail\Transport\Smtp',
     'options_class' => 'Zend\Mail\Transport\SmtpOptions',
     'options' => array(
-        'host' => 'smtp.gmail.com',
+        'host' => 'YOUR_SMTP_SERVER',
         'connection_class' => 'login',
         'connection_config' => array(
             'ssl' => 'tls',
-            'username' => 'test@gmail.com',
-            'password' => 'YOUR-PASSWORD-HERE'
+            'username' => 'YOUR_USERNAME',
+            'password' => 'YOUR_PASSWORD'
         ),
-        'port' => 587
+        'port' => YOUR_SERVER_PORT
     )
 );
 ```
