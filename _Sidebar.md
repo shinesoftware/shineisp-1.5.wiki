@@ -7,6 +7,7 @@
     * [Web Server](Web Server)
     * [Database Configuration](Database Configuration)
     * [Software Configuration](Software Configuration)
+    * [SMTP Mail](Smtp Mail)
 * [Modules](Modules)
     * [Admin](Admin)
       * [Layout](Admin Layout)
