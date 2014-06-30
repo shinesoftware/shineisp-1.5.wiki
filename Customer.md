@@ -1,0 +1,1 @@
+The customer module helps you to maintain all the client information into your database. You can search a customer by his/her firstname or company name and edit the customer details by a user friendly interface.
