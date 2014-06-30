@@ -26,4 +26,4 @@ In order to setup your connection string, you have to edit the pdo.local.php fil
 ```
 
 ### Import the data structure
-ShineISP has not a setup wizard, maybe you can help us to create it, by the way you have to import the data.sql files that you find in the "data" directory of every module.
+ShineISP has not a setup wizard, maybe you can help us to create it, by the way you have to import the data.sql files that you find in the "data" directory of **every module**.
