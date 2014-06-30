@@ -3,6 +3,7 @@
 * ShineISP Overview
     * [Web Hosting](Web Hosting)
     * [Getting Involved](Getting Involved)  
+    * [Download](Download)  
 * Configuration
     * [Web Server](Web Server)
     * [Database Configuration](Database Configuration)
