@@ -17,17 +17,6 @@ You have to change the menu name too! Open the YourModule/config/module.config.p
 
 		'navigation' => array(
 				'admin' => array(
-						'settings' => array(
-								'label' => _('Settings'),
-								'route' => 'zfcadmin',
-								'pages' => array (
-										array (
-												'label' => _('Dummys'),
-												'route' => 'zfcadmin/dummy/settings',
-												'icon' => 'fa fa-group'
-										),
-								),
-						),
 						'dummy' => array(
 								'label' => 'Dummy',
 								'route' => 'home',
