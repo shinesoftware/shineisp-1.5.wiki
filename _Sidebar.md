@@ -16,7 +16,7 @@
     * [Application](Application)
       * [Layout](Frontend Layout) 
       * [Homepage](Homepage)        
-    * [Dummy](Dummy) 
+    * [Dummy](Dummy-Module) 
     * [Base](Base)  
       * [Localization](Localization)
       * [Common Layout](Common Layout)
