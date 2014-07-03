@@ -1,5 +1,7 @@
 This module has been created to help the developers to follow the structure of the modules built in ShineISP. This module is a C.R.U.D. 
 
+The datagrid: [http://i.minus.com/ife6DuNudoXbr.png](http://i.minus.com/ife6DuNudoXbr.png)
+
 ### What is the CRUD?
 As Wikipedia writes, in computer programming, create, read, update and delete (as an acronym CRUD or possibly a Backronym) (Sometimes called SCRUD with an "S" for Search) are the four basic functions of persistent storage.
 
@@ -11,6 +13,8 @@ As Wikipedia tells is that the Model–view–controller (MVC) is a software arc
 
 ### So now?
 We have already tell you to copy and paste the Dummy module in the "modules" directory changing the name in what name you like. Then execute the data.sql file that you can see in the "data" directory within the Dummy module by PhpMyAdmin. Afterwards you have to enable the module using the config/application.config.php adding it in the main config array.
+
+The form: [http://i.minus.com/ibg6H7j14vl80Z.png](http://i.minus.com/ibg6H7j14vl80Z.png)
 
 ### The admin menu
 You have to change the menu name too! Open the YourModule/config/module.config.php and change the name of the 'label' and the path checking the route!
