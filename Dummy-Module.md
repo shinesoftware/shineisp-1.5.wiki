@@ -19,6 +19,8 @@ The form: [http://i.minus.com/ibg6H7j14vl80Z.png](http://i.minus.com/ibg6H7j14vl
 ### The admin menu
 You have to change the menu name too! Open the YourModule/config/module.config.php and change the name of the 'label' and the path checking the route!
 
+The menu: [http://i5.minus.com/iE5qEFVExgNVn.png](http://i5.minus.com/iE5qEFVExgNVn.png)
+
 		'navigation' => array(
 				'admin' => array(
 						'dummy' => array(
