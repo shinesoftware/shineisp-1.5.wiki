@@ -1,6 +1,6 @@
 In order to use ShineISP you have to follow these simple configuration steps:
 
-## Files and Directories
+### Files and Directories
 
 You have to create some **writable directories** in your local copy:
 
@@ -11,7 +11,7 @@ You have to create some **writable directories** in your local copy:
 
 These directories must be writtable from the Web Server. You **must not set 777 permissions** but the apache permissions and the right apache owner (eg. www-data) to all the files and directories.
 
-## Locale Configuration
+### Locale Configuration
 ShineISP is ready to the internationalization of the pages but you need to install the Gettext module. In a Debian server like you have to use this command: 
 
     sudo apt-get install gettext
