@@ -15,4 +15,7 @@ These directories must be writtable from the Web Server. You **must not set 777 
 ShineISP is ready to the internationalization of the pages but you need to install the Gettext module. In a Debian server like you have to use this command: 
 
     sudo apt-get install gettext
+    sudo apt-get install php5-intl
+
+Now restart the Apache.
 
