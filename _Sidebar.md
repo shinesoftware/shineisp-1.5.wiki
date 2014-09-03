@@ -1,4 +1,4 @@
-[**HOME**](Home)
+[**HOME**](/)
 
 * ShineISP Overview
     * [Web Hosting](Web Hosting)
