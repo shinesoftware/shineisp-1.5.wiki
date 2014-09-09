@@ -5,3 +5,5 @@ For instance:
 If we sell a web hosting service we need to show to the potential customer which are the main caracteristics of this service.
 
 Product Name, Price, Web Space, Domain, Bandwidth, etc.. are only a sample to explain that the product detail page is a group of attributes.
+
+![Attribute list](http://i.minus.com/ivH8PwOg6Zv47.png)
