@@ -1,0 +1,1 @@
+This module helps you to handle a catalog in your website. It is a simple catalog where you can store the product information. 
