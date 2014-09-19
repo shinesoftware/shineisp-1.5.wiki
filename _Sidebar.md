@@ -36,3 +36,4 @@
 * [Error Handler](Error Handler)
     * [Error Pages](Error Pages)
     * [Logging](Logging)
+    * [Common](Common errors)
