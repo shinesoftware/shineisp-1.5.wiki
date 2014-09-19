@@ -1,6 +1,6 @@
 These page is dedicated to all the common errors:
 
-## Database Connection Error
+### Database Connection Error
 
 If you get these errors you have to set the **pdo.local.php** with the right credentials! see the [Database Configuration](https://github.com/shinesoftware/shineisp2/wiki/Database%20Configuration#setup-the-database-credentials)
 
