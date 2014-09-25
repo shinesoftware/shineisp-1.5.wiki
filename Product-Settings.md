@@ -1,0 +1,1 @@
+In order to set the main behaviour of the product administration list you have to configure it by the "Product Setting" page. Here you can set the number of records that the list must contain or the columns (attributes) that the list must show to the administrator.
