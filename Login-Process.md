@@ -93,3 +93,7 @@ These are the main modules used by the ShineISP v.2. We would like thank all the
 - Hybridauth https://github.com/hybridauth/hybridauth
 - ScnSocialAuth https://github.com/SocalNick/ScnSocialAuth
 - GoalioForgotPassword https://github.com/goalio/GoalioForgotPassword
+
+### ShineISP v.2.0 - Registration and Login Module 
+
+here you can see a video preview of the module: http://youtu.be/pm4NdqT0mvQ
