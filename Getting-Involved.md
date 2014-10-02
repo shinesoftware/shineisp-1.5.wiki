@@ -12,3 +12,6 @@ We designed ShineISP in a modular way, you don’t have to be an expert on progr
 * MVC Programming
 * XML
 * Base UNIX application server configuration
+
+### Zend Framework Code Video Introduction
+This is a simple video preview of the source code and the Zend Framework 2 module structure: http://youtu.be/HGNKwzvtAUE
