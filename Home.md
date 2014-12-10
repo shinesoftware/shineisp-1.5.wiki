@@ -14,7 +14,10 @@ Zend Framework 2 is one of the most important framework for the web and in this 
 
 ### Database and Migration of Data
 
-ShineISP v.2 will use MySQL but we will try to offer also other database adapters in order to leave free the developers to improve the performance and the feature of the software. Zend Framework offers many way to connect the databases and the high quality of the code let you create a module to handle different adapters. In this new project we will use Zend/Db instead of the Doctrine in order to speed up the software. We are trying to maintain the data structure as much as possible close the old version in order to create a simple way to migrate the data.
+ShineISP v.2 will use MySQL but we will try to offer also other database adapters in order to leave free the developers to improve the performance and the feature of the software. Zend Framework offers many way to connect the databases and the high quality of the code let you create a module to handle different adapters. In this new project we will use Zend/Db instead of the Doctrine in order to speed up the software. 
+
+### Demo Site
+You can test the ShineISP application using the demo site. It is not updated everyday but the main features when released will be published at http://demo2.shineisp.com
 
 ### How can I contribute?
 
