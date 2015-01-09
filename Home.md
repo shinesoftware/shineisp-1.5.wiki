@@ -19,6 +19,12 @@ ShineISP v.2 will use MySQL but we will try to offer also other database adapter
 ### Demo Site
 You can test the ShineISP application using the demo site. It is not updated everyday but the main features when released will be published at http://demo2.shineisp.com
 
+#### Administration Site ####
+The admin panel is reachable by a simple login from here:
+http://demo2.shineisp.com/user/login
+User: demo@shineisp.com
+Pass: 1234567890
+
 ### How can I contribute?
 
 It's really simple because at the moment we are at the "Scratch Step". Now we can choose what we need to include in the software and how to write it. So if you are interested in a real collaboration with us, don't be scared write us! By the way you can help us in these important steps:
