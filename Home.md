@@ -26,6 +26,8 @@ The admin panel is reachable by a simple login from here:
     User: demo@shineisp.com
     Pass: 1234567890
 
+Then you have to go at http://demo2.shineisp.com/admin
+
 ### How can I contribute?
 
 It's really simple because at the moment we are at the "Scratch Step". Now we can choose what we need to include in the software and how to write it. So if you are interested in a real collaboration with us, don't be scared write us! By the way you can help us in these important steps:
