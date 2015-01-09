@@ -21,9 +21,10 @@ You can test the ShineISP application using the demo site. It is not updated eve
 
 #### Administration Site ####
 The admin panel is reachable by a simple login from here:
-http://demo2.shineisp.com/user/login
-User: demo@shineisp.com
-Pass: 1234567890
+
+    http://demo2.shineisp.com/user/login
+    User: demo@shineisp.com
+    Pass: 1234567890
 
 ### How can I contribute?
 
