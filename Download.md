@@ -15,7 +15,7 @@ Move all the files in the root of your **/var/www/shineisp**. Pay attention to a
 Now execute this command by SSH:
 
     php composer.phar self-update
-    php composer.phar update
+    php composer.phar install
 
 Wait the end of the process.   
 
